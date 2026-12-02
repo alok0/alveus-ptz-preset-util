@@ -1047,7 +1047,8 @@
       "shortplatform": { "pan": -50.58, "tilt": -2.96, "zoom": 7205, "focus": 8525 },
       "trainplatformb": { "pan": -59.63, "tilt": -7.33, "zoom": 1071, "focus": 6881 },
       "nearplatformt": { "pan": -10.61, "tilt": -3.63, "zoom": 797, "focus": 6618 },
-      "tinytree": { "pan": -26.77, "tilt": -5.62, "zoom": 7127, "focus": 8458 }
+      "tinytree": { "pan": -26.77, "tilt": -5.62, "zoom": 7127, "focus": 8458 },
+      "nearshortplatform": { "pan": -28.29, "tilt": -7.62, "zoom": 1219, "focus": 7867 }
     },
     "isRoaming": false,
     "speed": "65"
