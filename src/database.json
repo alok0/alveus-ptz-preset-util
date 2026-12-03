@@ -3,7 +3,7 @@
     "presets": {
       "insidebarn": { "pan": 79.52, "tilt": -7.27, "zoom": 1, "focus": 7231, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "grove": { "pan": -15.8, "tilt": -5.26, "zoom": 2098, "focus": 7888, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
-      "feedstall": { "pan": "89.55", "tilt": "-37.97", "zoom": "1", "focus": "4383", "brightness": "5100", "autofocus": "on", "autoiris": "on" },
+      "feedstall": { "pan": 89.55, "tilt": -37.97, "zoom": 1, "focus": 4383, "brightness": "5100", "autofocus": "on", "autoiris": "on" },
       "home": { "pan": -6.48, "tilt": -8.8, "zoom": 1, "focus": 2213, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "pool": { "pan": 42.69, "tilt": -1.93, "zoom": 1209, "focus": 7367, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "sky": { "pan": 0.13, "tilt": 6.15, "zoom": 1, "focus": 2003, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
@@ -25,7 +25,7 @@
       "penl": { "pan": 13.66, "tilt": -4.3, "zoom": 1455, "focus": 7704, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "penr": { "pan": 26.71, "tilt": -3.75, "zoom": 1455, "focus": 7652, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "pen": { "pan": 20.6, "tilt": -3.62, "zoom": 682, "focus": 7064, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
-      "brushr": { "pan": "-2.76", "tilt": "-7.45", "zoom": "2296", "focus": "6971", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "brushr": { "pan": -2.76, "tilt": -7.45, "zoom": 2296, "focus": 6971, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
       "stompyfood": { "pan": 95.1, "tilt": -9.25, "zoom": 1514, "focus": 6209, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "donksleep": { "pan": 17.63, "tilt": -5.08, "zoom": 4037, "focus": 6832, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "saltlick": { "pan": -24.56, "tilt": -5.58, "zoom": 9991, "focus": 8029, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
@@ -146,13 +146,13 @@
   },
   "crowindoor": {
     "presets": {
-      "platform": { "pan": "45.13", "tilt": "-35.96", "zoom": "2290", "focus": "9037", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "platform": { "pan": 45.13, "tilt": -35.96, "zoom": 2290, "focus": 9037, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
       "window": { "pan": 99.34, "tilt": -5.19, "zoom": 500, "focus": 9839, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "water": { "pan": 80.68, "tilt": -54.48, "zoom": 3700, "focus": 8716, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
-      "top": { "pan": "48.19", "tilt": "-13.71", "zoom": "1", "focus": "9892", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
-      "backcorner": { "pan": "45.77", "tilt": "0.00", "zoom": "2699", "focus": "8829", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
-      "outside": { "pan": "95.83", "tilt": "-46.50", "zoom": "1", "focus": "9892", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
-      "home": { "pan": "70.44", "tilt": "-59.34", "zoom": "1", "focus": "9963", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "top": { "pan": 48.19, "tilt": -13.71, "zoom": 1, "focus": 9892, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "backcorner": { "pan": 45.77, "tilt": 0, "zoom": 2699, "focus": 8829, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "outside": { "pan": 95.83, "tilt": -46.5, "zoom": 1, "focus": 9892, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "home": { "pan": 70.44, "tilt": -59.34, "zoom": 1, "focus": 9963, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
       "down": { "pan": 71.34, "tilt": -75.89, "zoom": 1, "focus": 9998, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "rightperch": { "pan": 113.27, "tilt": -10.09, "zoom": 1, "focus": 9733, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "backleftcorner": { "pan": 30.38, "tilt": -21.69, "zoom": 4890, "focus": 8636, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
@@ -179,15 +179,15 @@
       "platform": { "pan": -149.46, "tilt": -10.83, "zoom": 3240, "focus": 8797, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "bench": { "pan": -106.05, "tilt": -10.86, "zoom": 1000, "focus": 9415, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "water": { "pan": -128.91, "tilt": -31.15, "zoom": 1600, "focus": 8559, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
-      "home": { "pan": "-150.31", "tilt": "-14.39", "zoom": "1", "focus": "9592", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "home": { "pan": -150.31, "tilt": -14.39, "zoom": 1, "focus": 9592, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
       "corner": { "pan": -105.85, "tilt": -4.86, "zoom": 2500, "focus": 8497, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "left": { "pan": -158.31, "tilt": -6.88, "zoom": 1, "focus": 9433, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "right": { "pan": -125.31, "tilt": -6.38, "zoom": 1, "focus": 9468, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "ground": { "pan": -153.81, "tilt": -31.4, "zoom": 1, "focus": 9609, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
-      "treet": { "pan": "-176.46", "tilt": "-1.00", "zoom": "2500", "focus": "8465", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
-      "treeb": { "pan": "-176.45", "tilt": "-13.00", "zoom": "2000", "focus": "8559", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
-      "tree": { "pan": "-176.45", "tilt": "-5.00", "zoom": "300", "focus": "9188", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
-      "platforminside": { "pan": "154.54", "tilt": "-13.00", "zoom": "3799", "focus": "8413", "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "treet": { "pan": -176.46, "tilt": -1, "zoom": 2500, "focus": 8465, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "treeb": { "pan": -176.45, "tilt": -13, "zoom": 2000, "focus": 8559, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "tree": { "pan": -176.45, "tilt": -5, "zoom": 300, "focus": 9188, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
+      "platforminside": { "pan": 154.54, "tilt": -13, "zoom": 3799, "focus": 8413, "brightness": "5000", "autofocus": "on", "autoiris": "on" },
       "entry": { "pan": 126.19, "tilt": -48.78, "zoom": 1, "focus": 9698, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "insideperch": { "pan": 148.54, "tilt": -7.25, "zoom": 799, "focus": 9733, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "cache": { "pan": -153.81, "tilt": -25.89, "zoom": 1299, "focus": 8787, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
@@ -220,7 +220,6 @@
     "isRoaming": false,
     "speed": "70"
   },
-  "cloudServer": "CloudSpaceServer",
   "fox": {
     "presets": {
       "home": { "pan": -76.83, "tilt": -4.63, "zoom": 1, "focus": 9513, "brightness": 5000, "autofocus": "on" },
@@ -285,9 +284,9 @@
   "foxwideangle": { "presets": {}, "isRoaming": false },
   "foxcorner": {
     "presets": {
-      "den": { "pan": "-87.19", "tilt": "10.00", "zoom": "9999" },
+      "den": { "pan": -87.19, "tilt": 10, "zoom": 9999 },
       "table": { "pan": 114.24, "tilt": 16.89, "zoom": 8330 },
-      "home": { "pan": "0.00", "tilt": "0.00", "zoom": "1" },
+      "home": { "pan": 0, "tilt": 0, "zoom": 1 },
       "hillright": { "pan": -115.04, "tilt": -29.05, "zoom": 9999 },
       "training": { "pan": 61.94, "tilt": -28.44, "zoom": 8120 },
       "insidedoor": { "pan": 79.96, "tilt": 0, "zoom": 9999 },
@@ -298,10 +297,7 @@
     },
     "isRoaming": false
   },
-  "timeRestrictionDisabled": false,
   "foxden": { "presets": {}, "isRoaming": false },
-  "customcam": ["fullcamgeorgie", "fullcamparrot", "fullcampasture", "fullcamserval", "fullcamtoastcrunch", "fullcammarmoset"],
-  "customcambig": true,
   "hankcorner": { "presets": {}, "isRoaming": false },
   "hank": {
     "presets": {
@@ -316,8 +312,6 @@
     "isRoaming": false,
     "speed": "60"
   },
-  "customcamsbig": true,
-  "customcamscommand": "customcamsbig",
   "marmoset": {
     "presets": {
       "table": { "pan": 136.26, "tilt": -21.59, "zoom": 664, "focus": 5522, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
@@ -876,7 +870,6 @@
     "isRoaming": false
   },
   "blockedUsers": {},
-  "enabledSubs": true,
   "lockoutCams": {},
   "lockoutPTZ": {},
   "pasturefeeder": {
@@ -1073,7 +1066,6 @@
     },
     "isRoaming": false
   },
-  "overridecam": "chicken",
   "emu": {
     "presets": {
       "pond": { "pan": -98.03, "tilt": -14.03, "zoom": 1, "focus": 7496, "brightness": 5000, "autofocus": "on" },
