@@ -1174,7 +1174,8 @@
       "home": { "pan": 0, "tilt": 0, "zoom": 1 },
       "rightcorner": { "pan": 110.81, "tilt": 44, "zoom": 6424 },
       "leftcorner": { "pan": 51.19, "tilt": 103.83, "zoom": 6424 },
-      "window": { "pan": -94.92, "tilt": -94.92, "zoom": 5503 }
+      "window": { "pan": -94.92, "tilt": -94.92, "zoom": 5503 },
+      "farcorner": { "pan": 51.19, "tilt": 103.83, "zoom": 6424 }
     }
   }
 }
