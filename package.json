@@ -5,7 +5,7 @@
   "type": "module",
   "packageManager": "yarn@4.19.0",
   "engines": {
-    "node": "26.13.x"
+    "node": "26.14.x"
   },
   "engineStrict": true,
   "scripts": {
@@ -48,7 +48,7 @@
     "@tsconfig/vite-react": "8.1.2",
     "@types/eslint-plugin-jsx-a11y": "6.10.1",
     "@types/eslint-plugin-promise": "7.3.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/pannellum": "2.5.2",
     "@types/react": "19.3.1",
     "eslint": "10.15.0",
