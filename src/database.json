@@ -799,7 +799,8 @@
       "homew": { "pan": -1.74, "tilt": -14.25, "zoom": 1, "focus": 5573 },
       "den2tl": { "pan": -35.87, "tilt": -18.06, "zoom": 181, "focus": 7678 },
       "boxtmp": { "pan": -23.2, "tilt": -53.06, "zoom": 1, "focus": 7857 },
-      "den2r": { "pan": -7.96, "tilt": -40.51, "zoom": 1, "focus": 5573 }
+      "den2r": { "pan": -7.96, "tilt": -40.51, "zoom": 1, "focus": 5573 },
+      "den2": { "pan": -29.79, "tilt": -28.74, "zoom": 1, "focus": 7499 }
     },
     "isRoaming": false,
     "speed": "60"
