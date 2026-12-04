@@ -60,7 +60,11 @@ const imports = await Promise.all(
 
       return `import ${fname} from "./${fname}.webp";`;
     } catch (e) {
-      console.log(cam, preset, JSON.stringify(e));
+      if (typeof e === "object" && e && "code" in e && e.code === "ENOENT") {
+        // silence most common error
+      } else {
+        console.log(cam, preset, JSON.stringify(e));
+      }
 
       return `const ${fname} = null;`;
     }
