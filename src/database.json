@@ -1169,5 +1169,5 @@
     }
   },
   "parrotindoor": { "presets": { "home": { "pan": 0, "tilt": 0, "zoom": 1 } } },
-  "macawindoor": { "presets": { "home": { "pan": 0, "tilt": 0, "zoom": 1 } } }
+  "macawindoor": { "presets": { "home": { "pan": 0, "tilt": 0, "zoom": 1 }, "rightcorner": { "pan": 110.81, "tilt": 44, "zoom": 6424 } } }
 }
