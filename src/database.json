@@ -1164,7 +1164,8 @@
       "belowshortplatform": { "pan": 43.15, "tilt": -2.47, "zoom": 3964, "focus": 7257 },
       "trainingplatformr": { "pan": 31.44, "tilt": -0.02, "zoom": 2359, "focus": 7492 },
       "shortplatform": { "pan": 43.33, "tilt": 0, "zoom": 3901, "focus": 7363 },
-      "leftnear": { "pan": 8.2, "tilt": -21.63, "zoom": 1, "focus": 1 }
+      "leftnear": { "pan": 8.2, "tilt": -21.63, "zoom": 1, "focus": 1 },
+      "fencefarright": { "pan": 97.2, "tilt": -4.11, "zoom": 1, "focus": 1 }
     }
   },
   "parrotindoor": { "presets": { "home": { "pan": 0, "tilt": 0, "zoom": 1 } } },
