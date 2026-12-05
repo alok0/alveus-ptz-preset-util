@@ -18,6 +18,7 @@ import pasture_pano from "./pasture_pano.avif";
 import pasturelower_pano from "./pasturelower_pano.webp";
 import pushin_pano from "./pushin_pano.webp";
 import pushout_pano from "./pushout_pano.webp";
+import roach_pano from "./roach_pano.avif";
 import serval_pano from "./serval_pano.webp";
 import servalcorner_pano from "./servalcorner_pano.webp";
 import servalindoor_pano from "./servalindoor_pano.webp";
@@ -54,9 +55,9 @@ const images: Record<CamType, string | null> = {
   wolfswitch: wolfswitch_pano,
   emu: emu_pano,
   emucover: emucover_pano,
+  roach: roach_pano,
 
   noodle: null,
-  roach: null,
   marty: null,
   patchy: null,
   event: null,

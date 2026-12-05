@@ -71,7 +71,7 @@ export const Map = ({ cam }: { cam: CamType }) => {
       autoLoad: true,
       panorama: backgroundImage,
       vaov: 160,
-      minPitch: -85,
+      minPitch: -90,
       maxPitch: 30,
       minHfov: 6,
       maxHfov: 120,
