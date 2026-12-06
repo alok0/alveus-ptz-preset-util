@@ -1195,7 +1195,7 @@
       "rightcorner": { "pan": 110.81, "tilt": 59, "zoom": 6424 },
       "leftcorner": { "pan": -90, "tilt": -19, "zoom": 5218 },
       "window": { "pan": -94.92, "tilt": -94.92, "zoom": 5503 },
-      "farcorner": { "pan": 51.19, "tilt": 103.83, "zoom": 6424 },
+      "farcorner": { "pan": 15.83, "tilt": 110.83, "zoom": 6424 },
       "farcornerb": { "pan": 60.19, "tilt": 26.5, "zoom": 6424 },
       "bowll": { "pan": -80.91, "tilt": 82.92, "zoom": 7174 }
     }
