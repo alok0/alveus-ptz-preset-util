@@ -1045,7 +1045,8 @@
       "tinytree": { "pan": -26.77, "tilt": -5.62, "zoom": 7127, "focus": 8458 },
       "nearshortplatform": { "pan": -28.29, "tilt": -7.62, "zoom": 1219, "focus": 7867 },
       "nearshortplatformb": { "pan": -29.88, "tilt": -11.65, "zoom": 2842, "focus": 8124 },
-      "pondw": { "pan": -49.51, "tilt": -7.5, "zoom": 916, "focus": 7648 }
+      "pondw": { "pan": -49.51, "tilt": -7.5, "zoom": 916, "focus": 7648 },
+      "trainingplatformr": { "pan": -52.59, "tilt": -9.67, "zoom": 186, "focus": 5682 }
     },
     "isRoaming": false,
     "speed": "65"
