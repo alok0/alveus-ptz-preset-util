@@ -1048,7 +1048,8 @@
       "pondw": { "pan": -49.51, "tilt": -7.5, "zoom": 916, "focus": 7648 },
       "trainingplatformr": { "pan": -52.59, "tilt": -9.67, "zoom": 186, "focus": 5682 },
       "log": { "pan": 12.89, "tilt": -18.07, "zoom": 930, "focus": 6899 },
-      "farleft": { "pan": -51.22, "tilt": -3.44, "zoom": 813, "focus": 7334 }
+      "farleft": { "pan": -51.22, "tilt": -3.44, "zoom": 813, "focus": 7334 },
+      "nearplatforml": { "pan": -17.39, "tilt": -9.21, "zoom": 1, "focus": 9052 }
     },
     "isRoaming": false,
     "speed": "65"
