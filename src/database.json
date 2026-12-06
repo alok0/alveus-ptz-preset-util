@@ -1185,7 +1185,8 @@
       "leftcorner": { "pan": -98.06, "tilt": 88.67, "zoom": 6087 },
       "rightcorner": { "pan": 90, "tilt": 2, "zoom": 5218 },
       "ground": { "pan": -1.41, "tilt": -81.5, "zoom": 5218 },
-      "bowlr": { "pan": 141.56, "tilt": 7.91, "zoom": 8206 }
+      "bowlr": { "pan": 141.56, "tilt": 7.91, "zoom": 8206 },
+      "window": { "pan": 90, "tilt": -51.5, "zoom": 5218 }
     }
   },
   "macawindoor": {
