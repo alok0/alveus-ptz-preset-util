@@ -16,6 +16,7 @@ import marmin_pano from "./marmin_pano.webp";
 import parrot_pano from "./parrot_pano.webp";
 import pasture_pano from "./pasture_pano.avif";
 import pasturelower_pano from "./pasturelower_pano.webp";
+import patchy_pano from "./patchy_pano.avif";
 import pushin_pano from "./pushin_pano.webp";
 import pushout_pano from "./pushout_pano.webp";
 import roach_pano from "./roach_pano.avif";
@@ -56,10 +57,10 @@ const images: Record<CamType, string | null> = {
   emu: emu_pano,
   emucover: emucover_pano,
   roach: roach_pano,
+  patchy: patchy_pano,
 
   noodle: null,
   marty: null,
-  patchy: null,
   event: null,
 };
 
