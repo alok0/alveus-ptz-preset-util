@@ -1188,7 +1188,8 @@
       "ground": { "pan": -1.41, "tilt": -81.5, "zoom": 5218 },
       "bowlr": { "pan": 141.56, "tilt": 7.91, "zoom": 8206 },
       "window": { "pan": 90, "tilt": -51.5, "zoom": 5218 },
-      "farcornerf": { "pan": -10.69, "tilt": 64, "zoom": 6794 }
+      "farcornerf": { "pan": -10.69, "tilt": 64, "zoom": 6794 },
+      "miasleep": { "pan": -65.77, "tilt": 14.83, "zoom": 7872 }
     }
   },
   "macawindoor": {
