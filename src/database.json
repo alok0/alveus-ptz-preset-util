@@ -59,7 +59,8 @@
       "dragonflytmp": { "pan": -0.8, "tilt": -1.16, "zoom": 3823, "focus": 7507 },
       "haystack": { "pan": 135, "tilt": 8.1, "zoom": 464, "focus": 2266 },
       "penb": { "pan": 21.49, "tilt": -4.68, "zoom": 1662, "focus": 7524 },
-      "winniebush": { "pan": 30.8, "tilt": -5.09, "zoom": 1455, "focus": 7635 }
+      "winniebush": { "pan": 30.8, "tilt": -5.09, "zoom": 1455, "focus": 7635 },
+      "penotmp": { "pan": 1.67, "tilt": -4.71, "zoom": 10450, "focus": 8110 }
     },
     "isRoaming": false,
     "roamTime": "12",
