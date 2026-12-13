@@ -1150,7 +1150,8 @@
       "pit2": { "pan": -139.58, "tilt": -30.23, "zoom": 87, "focus": 3343 },
       "pit3": { "pan": -116.84, "tilt": -31.28, "zoom": 87, "focus": 3343 },
       "floorr": { "pan": -108.63, "tilt": -42.8, "zoom": 1, "focus": 5005 },
-      "windowl": { "pan": 141.46, "tilt": -56.31, "zoom": 1, "focus": 7006 }
+      "windowl": { "pan": 141.46, "tilt": -56.31, "zoom": 1, "focus": 7006 },
+      "topleftr": { "pan": 173.74, "tilt": -0.26, "zoom": 689, "focus": 3881 }
     },
     "isRoaming": false
   },
