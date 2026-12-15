@@ -13,6 +13,7 @@ import georgie_pano from "./georgie_pano.webp";
 import macaw_pano from "./macaw_pano.webp";
 import marm_pano from "./marm_pano.webp";
 import marmin_pano from "./marmin_pano.webp";
+import noodle_pano from "./noodle_pano.avif";
 import parrot_pano from "./parrot_pano.webp";
 import pasture_pano from "./pasture_pano.avif";
 import pasturelower_pano from "./pasturelower_pano.webp";
@@ -58,8 +59,8 @@ const images: Record<CamType, string | null> = {
   emucover: emucover_pano,
   roach: roach_pano,
   patchy: patchy_pano,
+  noodle: noodle_pano,
 
-  noodle: null,
   marty: null,
   event: null,
 };

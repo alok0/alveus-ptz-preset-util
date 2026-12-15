@@ -19,9 +19,9 @@ export const cams = [
   "georgie",
   "toast",
   "noodle",
-  "roach",
-  "marty",
   "patchy",
+  "marty",
+  "roach",
   "emu",
   "emucover",
   "parrot",
@@ -33,6 +33,6 @@ export const cams = [
 ] as const;
 export type CamType = (typeof cams)[number];
 
-const HiddenCams = new Set(["noodle", "marty", "event"]);
+const HiddenCams = new Set(["marty", "event"]);
 
 export const isCamHidden = (v: string) => HiddenCams.has(v);
