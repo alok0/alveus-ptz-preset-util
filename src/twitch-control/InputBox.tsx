@@ -33,7 +33,9 @@ const commands = new Fuse([
   "!resetlivecams",
 ]);
 
-const cams = new Fuse(fullCamList, { includeScore: true });
+const cams = new Fuse([...fullCamList, "chin", "chin2", "chin3", "chin4"], {
+  includeScore: true,
+});
 
 const camSearch = (
   q: string,
