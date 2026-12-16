@@ -1,5 +1,6 @@
 import type { CamType } from "./cams";
 import {
+  bb,
   chicken,
   chickenindoor,
   crow,
@@ -35,6 +36,7 @@ import {
 import type { CamDataInputType } from "./Preset";
 
 export const database = {
+  bb,
   chicken,
   chickenindoor,
   crow,

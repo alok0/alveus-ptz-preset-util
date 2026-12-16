@@ -62,6 +62,7 @@ const images: Record<CamType, string | null> = {
   noodle: noodle_pano,
 
   marty: null,
+  bb: null,
   event: null,
 };
 
