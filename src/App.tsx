@@ -6,7 +6,6 @@ import { Route, Router, Switch, useLocation, useRoute } from "wouter";
 import { useHashLocation } from "wouter/use-hash-location";
 import { cams } from "./cams";
 import { ChinCams } from "./ChinCams";
-import { useDevModeState } from "./dev-mode";
 import { Map } from "./Map";
 import { NavWrapper } from "./Nav";
 import { theme } from "./theme";
@@ -58,7 +57,6 @@ const ErrorFallback: React.FC<FallbackProps> = ({ error }) => {
 };
 
 export const App = () => {
-  const [devMode] = useDevModeState();
   return (
     <ErrorBoundary FallbackComponent={ErrorFallback}>
       <Router hook={useHashLocation}>
@@ -84,9 +82,7 @@ export const App = () => {
                   <Route path="/cam" component={AppMain} />
                   <Route path="/zoom-visual" component={ZoomVisual} />
                   <Route path="/chin-cams" component={ChinCams} />
-                  {devMode && (
-                    <Route path="/chat-control" component={ControlChatMain} />
-                  )}
+                  <Route path="/chat-control" component={ControlChatMain} />
                   <Route>
                     {/* fallback */}
                     <AppMain />
