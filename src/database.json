@@ -640,7 +640,7 @@
       "downleft": { "pan": -138.52, "tilt": -63.98, "zoom": 1, "focus": 1, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "water": { "pan": -131.72, "tilt": -23.22, "zoom": 172, "focus": 6006, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "fencel": { "pan": -112.45, "tilt": -8.69, "zoom": 1, "focus": 2503, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
-      "platformlefttop": { "pan": -133.52, "tilt": -4.71, "zoom": 922, "focus": 6600, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
+      "platformlefttop": { "pan": -134.02, "tilt": -4.93, "zoom": 530, "focus": 5406, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "fencer": { "pan": -84.95, "tilt": -11.84, "zoom": 1, "focus": 1, "brightness": 5000, "autofocus": "on", "autoiris": "on" },
       "staffdoor": { "pan": -71.08, "tilt": -11.32, "zoom": 1, "focus": 1, "brightness": 5000, "autofocus": "on", "autoiris": "on" }
     },
