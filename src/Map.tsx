@@ -8,6 +8,7 @@ import { type CamType } from "./cams";
 import { getImage } from "./images";
 import { CamData } from "./Preset";
 import { PresetTooltip } from "./PresetTooltip";
+import { mouseZoomCenter } from "./PanoUtil";
 const { database } = await import("./database");
 
 export const Map = ({ cam }: { cam: CamType }) => {
@@ -82,6 +83,9 @@ export const Map = ({ cam }: { cam: CamType }) => {
       showControls: false,
       hotSpots,
       friction: 0.35,
+      // @ts-expect-error pannellum types are wrong
+      doubleClickZoom: false,
+      mouseZoom: false,
       strings: {
         bylineLabel: " ",
       },
@@ -182,6 +186,59 @@ export const Map = ({ cam }: { cam: CamType }) => {
         }}
         onMouseOut={() => {
           setCoord(null);
+        }}
+        onDoubleClick={(e) => {
+          if (!viewer) {
+            return;
+          }
+          e.preventDefault();
+          viewer.stopMovement();
+
+          const c = viewer.mouseEventToCoords(e.nativeEvent);
+
+          const newFov =
+            viewer.getHfov() === viewer.getHfovBounds()[0]
+              ? viewer.getHfovBounds()[1]
+              : viewer.getHfov() / 2;
+          if (c) {
+            viewer.lookAt(c[0], c[1], newFov, 1000);
+          } else {
+            viewer.setHfov(newFov);
+          }
+        }}
+        onWheel={(e) => {
+          if (!viewer) {
+            return;
+          }
+          e.preventDefault();
+          viewer.stopMovement();
+
+          const mouseCoords = viewer.mouseEventToCoords(e.nativeEvent);
+
+          const currentFov = viewer.getHfov();
+          const newFov = currentFov + e.deltaY * 0.05;
+
+          if (
+            newFov >= viewer.getHfovBounds()[1] ||
+            newFov <= viewer.getHfovBounds()[0]
+          ) {
+            return;
+          }
+
+          if (mouseCoords) {
+            const [newPitch, newYaw] = mouseZoomCenter(
+              viewer.getPitch(),
+              viewer.getYaw(),
+              mouseCoords[0],
+              mouseCoords[1],
+              currentFov,
+              newFov,
+            );
+
+            viewer.lookAt(newPitch, newYaw, newFov, 0);
+          } else {
+            viewer.setHfov(newFov);
+          }
         }}
         onClick={() => {
           void (async () => {
