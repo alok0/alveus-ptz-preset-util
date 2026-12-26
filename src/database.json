@@ -1055,7 +1055,8 @@
       "nearplatforml": { "pan": -17.39, "tilt": -9.21, "zoom": 1, "focus": 9052 },
       "midrighttopr": { "pan": -22.65, "tilt": -0.93, "zoom": 966, "focus": 6790 },
       "midrighttopl": { "pan": -26.22, "tilt": -0.93, "zoom": 966, "focus": 6705 },
-      "doorplatform": { "pan": -49.25, "tilt": -1.75, "zoom": 10047, "focus": 8585 }
+      "doorplatform": { "pan": -49.25, "tilt": -1.75, "zoom": 10047, "focus": 8585 },
+      "nearplatformtr": { "pan": -5.55, "tilt": -3.75, "zoom": 797, "focus": 7115 }
     },
     "isRoaming": false,
     "speed": "65"
