@@ -750,10 +750,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/jetbrains-mono@npm:5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource-variable/jetbrains-mono@npm:5.3.1"
-  checksum: 10c0/e313eeae23b6d27a61305ed928c425e2d359517f73c2d2a8e391accc6d26b9a8ea29bdec69bebe1157ba7eba52e94bb71aac8f7dce620cde3eba059177a85bec
+"@fontsource-variable/jetbrains-mono@npm:6.0.2":
+  version: 6.0.2
+  resolution: "@fontsource-variable/jetbrains-mono@npm:6.0.2"
+  checksum: 10c0/e2e4c6ef0f638f8e270f002c59bf73b4b82f68094df8eb626110965f4b1e2d321a75c2f7d36b2515555fc7543bc58abea7b48b1a9fb8a49124561306dc30d8fa
   languageName: node
   linkType: hard
 
@@ -1864,7 +1864,7 @@ __metadata:
     "@emotion/styled": "npm:11.14.1"
     "@eslint-react/eslint-plugin": "npm:5.30.9"
     "@eslint/js": "npm:10.0.1"
-    "@fontsource-variable/jetbrains-mono": "npm:5.3.1"
+    "@fontsource-variable/jetbrains-mono": "npm:6.0.2"
     "@mdi/js": "npm:7.4.47"
     "@mui/icons-material": "npm:9.6.0"
     "@mui/material": "npm:9.6.0"
